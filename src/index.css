@@ -1,0 +1,35 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap");
+
+@import "tailwindcss";
+@plugin "daisyui" {
+  themes: light --default;
+}
+
+@plugin "daisyui/theme" {
+  themes: light;
+  default: true;
+
+  --color-primary: #64b6ac; /* Verdigris – main brand color (fresh, calm) */
+  --color-secondary: #c0fdfb; /* Celeste – soft secondary accent */
+  --color-accent: #fad4c0; /* Apricot – warm, friendly tone */
+  --color-info: #fee9e1; /* Misty Rose – gentle background highlight */
+  --color-neutral: #b09e99; /* Cinereous – neutral brown-gray */
+  --color-base-100: #ffffff; /* Main background */
+  --color-base-200: #fee9e1; /* Light background section */
+  --color-base-300: #fad4c0; /* Accent background */
+  --color-muted: #706f6f; /* Secondary text */
+}
+
+.active {
+  text-decoration: underline;
+  text-decoration-thickness: 3px;
+  text-underline-offset: 6px;
+  color: #fad4c0;
+  transition: all 0.25s ease;
+}
+
+:root {
+  --font-heading: "Poppins", sans-serif;
+  --font-body: "Nunito", sans-serif;
+}
